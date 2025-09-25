@@ -22,7 +22,7 @@
             ]
           },
           {
-            "group": "Customization",
+            "group": "Customize",
             "pages": [
               "essentials/settings",
               "essentials/navigation"
